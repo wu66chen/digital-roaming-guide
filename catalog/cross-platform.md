@@ -6,7 +6,7 @@
 
 | 软件 | 用途 | 官网 | GitHub | 我的使用体验 |
 | --- | --- | --- | --- | --- |
-| **Bitwarden** | 跨设备密码管理 | [官网](https://bitwarden.com/download/) | [GitHub](https://github.com/bitwarden/clients) | *待填写* |
+| **Bitwarden** | 跨设备密码管理 | [官网](https://bitwarden.com/download/) | [GitHub](https://github.com/bitwarden/clients) | 实用功能多、方便；个人使用，免费功能完全足够，把 Chrome 和 Apple 的密码整合进去，密码就不用到处找了 |
 
 ## 按需安装
 
